@@ -31,6 +31,6 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Release
-        uses: softprops/action-gh-release@6680cc089e59314c4460b839412c25fb6a71ce3b
+        uses: softprops/action-gh-release@6078ae6d65ada3719307dac387f99d2e809e103d
         with:
           generate_release_notes: true
